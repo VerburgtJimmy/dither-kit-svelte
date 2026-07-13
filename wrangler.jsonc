@@ -1,0 +1,10 @@
+{
+  "$schema": "https://unpkg.com/wrangler/config-schema.json",
+  "name": "dither-kit-svelte",
+  "compatibility_date": "2026-07-01",
+  // Assets-only Worker: serves the prerendered SvelteKit output (docs page +
+  // the registry JSON under /r) as a static site.
+  "assets": {
+    "directory": "./build"
+  }
+}
