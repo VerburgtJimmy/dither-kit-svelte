@@ -7,9 +7,8 @@ import type {
 /** Everything the docs page renders from: install commands, demo data, the
  * tweak model, and the live code snippets. */
 
-// Update this to the deployed site origin (the site serves its own registry
-// from /r, so a Cloudflare Pages subdomain works as-is).
-export const REGISTRY_BASE = "https://dither-kit-svelte.pages.dev/r"
+// The deployed site serves its own registry from /r.
+export const REGISTRY_BASE = "https://dither-kit-svelte.jimmyverburgt.com/r"
 export const regItem = (item: string): string => `${REGISTRY_BASE}/${item}.json`
 export const REGISTRY_URL = `${REGISTRY_BASE}/{name}.json`
 

@@ -1,7 +1,7 @@
 {
   "$schema": "https://shadcn-svelte.com/schema/registry.json",
   "name": "dither-kit",
-  "homepage": "https://github.com/jimmyverburgt/dither-kit-svelte",
+  "homepage": "https://dither-kit-svelte.jimmyverburgt.com",
   "items": [
     {
       "name": "core",

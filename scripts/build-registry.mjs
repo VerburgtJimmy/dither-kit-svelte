@@ -25,8 +25,7 @@ const OUT = join(ROOT, "static/r")
 // Where files land in a consumer's SvelteKit project (relative to its root).
 const TARGET_DIR = "src/lib/components/dither-kit"
 const NS = "@dither-kit"
-// TODO: set to the deployed demo/registry site once it has a home.
-const HOMEPAGE = "https://github.com/jimmyverburgt/dither-kit-svelte"
+const HOMEPAGE = "https://dither-kit-svelte.jimmyverburgt.com"
 const AUTHOR = "Jimmy Verburgt"
 
 // Shared npm deps live on `core`; chart items inherit them via

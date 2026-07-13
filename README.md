@@ -11,7 +11,7 @@ Serve this repo's registry (any static host - the SvelteKit demo site serves it 
 ```json
 {
   "registries": {
-    "@dither-kit": "https://<your-host>/r/{name}.json"
+    "@dither-kit": "https://dither-kit-svelte.jimmyverburgt.com/r/{name}.json"
   }
 }
 ```
@@ -26,7 +26,7 @@ npx shadcn-svelte@latest add @dither-kit/radar-chart
 npx shadcn-svelte@latest add @dither-kit/dither-kit    # everything at once
 ```
 
-No namespace config? Use the raw URL instead: `npx shadcn-svelte@latest add https://<your-host>/r/area-chart.json`.
+No namespace config? Use the raw URL instead: `npx shadcn-svelte@latest add https://dither-kit-svelte.jimmyverburgt.com/r/area-chart.json`.
 
 Files land in `src/lib/components/dither-kit/`. Then:
 
