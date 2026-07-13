@@ -1,0 +1,7 @@
+node_modules
+/build
+/.svelte-kit
+/dist
+.DS_Store
+Thumbs.db
+vite.config.ts.timestamp-*

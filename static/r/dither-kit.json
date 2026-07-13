@@ -1,0 +1,27 @@
+{
+  "$schema": "https://shadcn-svelte.com/schema/registry-item.json",
+  "name": "dither-kit",
+  "type": "registry:component",
+  "title": "Dither Kit - Everything",
+  "description": "All of Dither Kit: area, line, bar, pie, and radar dithered charts on one tiny canvas engine, plus the avatar/button/gradient extras. Inspired by Evil Charts (evilcharts.com).",
+  "author": "Jimmy Verburgt",
+  "dependencies": [],
+  "devDependencies": [],
+  "registryDependencies": [
+    "@dither-kit/area-chart",
+    "@dither-kit/bar-chart",
+    "@dither-kit/pie-chart",
+    "@dither-kit/radar-chart",
+    "@dither-kit/avatar",
+    "@dither-kit/button",
+    "@dither-kit/gradient"
+  ],
+  "files": [
+    {
+      "path": "src/lib/components/dither-kit/index.ts",
+      "type": "registry:component",
+      "target": "src/lib/components/dither-kit/index.ts",
+      "content": "export { default as ActiveDot } from \"./active-dot.svelte\"\nexport { default as Area } from \"./area.svelte\"\nexport { default as AreaChart } from \"./area-chart.svelte\"\nexport { default as DitherAvatar, type AvatarMirror } from \"./avatar.svelte\"\nexport { default as Bar } from \"./bar.svelte\"\nexport { default as BarChart } from \"./bar-chart.svelte\"\nexport { default as DitherButton, type ButtonVariant } from \"./button.svelte\"\nexport type {\n  AreaVariant,\n  CartesianChartProps,\n  ChartConfig,\n  ChartType,\n  Margins,\n  SeriesKind,\n  SeriesProps,\n  StrokeVariant,\n} from \"./chart-context.svelte\"\nexport type {\n  BloomBlend,\n  BloomConfig,\n  BloomInput,\n  BloomLevel,\n} from \"./dither-paint\"\nexport { default as Dot, type DotVariant } from \"./dot.svelte\"\nexport {\n  default as DitherGradient,\n  type GradientDirection,\n} from \"./gradient.svelte\"\nexport { default as Grid } from \"./grid.svelte\"\nexport { default as Legend } from \"./legend.svelte\"\nexport { default as Line } from \"./line.svelte\"\nexport { default as LineChart } from \"./line-chart.svelte\"\nexport type { DitherColor } from \"./palette\"\nexport type { PixelBloom, PixelColor } from \"./pixel\"\nexport { default as Pie } from \"./pie.svelte\"\nexport { default as PieChart } from \"./pie-chart.svelte\"\nexport type { PieChartProps, RadarChartProps } from \"./polar-context.svelte\"\nexport { default as Radar } from \"./radar.svelte\"\nexport { default as RadarChart } from \"./radar-chart.svelte\"\nexport type { StackType } from \"./scales\"\nexport { default as Sparkline } from \"./sparkline.svelte\"\nexport { default as Tooltip, type TooltipVariant } from \"./tooltip.svelte\"\nexport { default as XAxis } from \"./x-axis.svelte\"\nexport { default as YAxis } from \"./y-axis.svelte\"\n"
+    }
+  ]
+}
