@@ -47,10 +47,19 @@
   --color-border: var(--border);
 }
 
-/* Stand-in for the original site's pixel display font. */
-@utility font-pixel-geist {
-  font-family: var(--font-mono);
-  letter-spacing: 0.04em;
+/* Geist Pixel by Vercel (vercel.com/font, OFL) - the pixel display font.
+ * Square variant; the repo ships circle/grid/triangle/line too. */
+@font-face {
+  font-family: "Geist Pixel";
+  src: url("/fonts/GeistPixel-Square.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@utility font-pixel {
+  font-family: "Geist Pixel", var(--font-mono);
+  letter-spacing: 0.02em;
 }
 
 @layer base {

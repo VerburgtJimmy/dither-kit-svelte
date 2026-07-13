@@ -69,7 +69,11 @@ The user-facing API is identical, with the usual Svelte conventions:
 
 - `src/lib/registry/dither-kit/` - the component sources (source of truth).
 - `src/routes/+page.svelte` - live demo of every chart family.
-- `scripts/build-registry.mjs` - regenerates `static/r/*.json` + `registry.json` (`npm run registry:build`).
+- `scripts/build-registry.mjs` - regenerates `static/r/*.json` (`npm run registry:build`).
+
+## Credits
+
+The docs page's pixel display font is [Geist Pixel](https://vercel.com/font) by Vercel (OFL, Square variant), self-hosted in `static/fonts/`.
 
 ## Dev
 

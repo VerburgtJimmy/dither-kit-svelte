@@ -9,7 +9,7 @@
 //       npx shadcn-svelte@latest add https://<your-host>/r/area-chart.json
 //     or register the namespace once in components.json:
 //       "registries": { "@dither-kit": "https://<your-host>/r/{name}.json" }
-//   • static/r/registry.json + registry.json (repo root) - the registry index.
+//   • static/r/registry.json - the registry index.
 //
 // Svelte 5 port of dither-kit (github.com/Boring-Software-Inc/dither-kit),
 // which is heavily inspired by Evil Charts (https://evilcharts.com).
@@ -229,9 +229,8 @@ const index = {
   })),
 }
 writeFileSync(join(OUT, "registry.json"), `${JSON.stringify(index, null, 2)}\n`)
-writeFileSync(join(ROOT, "registry.json"), `${JSON.stringify(index, null, 2)}\n`)
 
 const total = ITEMS.reduce((n, it) => n + it.files.length, 0)
 console.log(
-  `registry: wrote ${ITEMS.length} items (${total} file refs) → static/r/{${ITEMS.map((i) => i.name).join(",")}}.json + static/r/registry.json + registry.json`
+  `registry: wrote ${ITEMS.length} items (${total} file refs) → static/r/{${ITEMS.map((i) => i.name).join(",")}}.json + static/r/registry.json`
 )

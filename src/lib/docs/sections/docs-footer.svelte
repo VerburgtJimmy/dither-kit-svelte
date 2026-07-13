@@ -1,7 +1,7 @@
 <footer
   class="flex flex-wrap items-center justify-between gap-3 border-t pt-6 text-xs text-muted-foreground"
 >
-  <span class="font-pixel-geist">dither-kit-svelte</span>
+  <span class="font-pixel">dither-kit-svelte</span>
   <span class="font-mono">
     a Svelte 5 port of
     <a

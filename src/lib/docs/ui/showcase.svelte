@@ -31,7 +31,7 @@
   class="flex flex-col gap-4"
 >
   <div class="flex flex-wrap items-center gap-2">
-    <h3 class="font-pixel-geist text-sm text-foreground">{title}</h3>
+    <h3 class="font-pixel text-sm text-foreground">{title}</h3>
     <button
       type="button"
       onclick={() => copy.copy(install)}

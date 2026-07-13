@@ -10,7 +10,7 @@
 
 <div class="flex flex-col gap-14">
   <div class="flex items-center gap-3">
-    <h2 class="font-pixel-geist text-lg text-foreground">beyond charts</h2>
+    <h2 class="font-pixel text-lg text-foreground">beyond charts</h2>
     <DitherStrip class="h-1.5 flex-1" />
     <span class="font-mono text-xs text-muted-foreground">
       standalone: none of these pull in the chart engine

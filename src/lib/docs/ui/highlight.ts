@@ -1,13 +1,7 @@
 /** Tiny Svelte-ish tokenizer for the docs snippets. No dependency, themed to
  * the dither palette, adapts to light and dark via classes. */
 
-export type TokenType =
-  | "comment"
-  | "string"
-  | "tag"
-  | "attr"
-  | "number"
-  | "punct"
+type TokenType = "comment" | "string" | "tag" | "attr" | "number" | "punct"
 
 const TOKEN_RE =
   /(<!--[\s\S]*?-->|\/\/[^\n]*)|("(?:[^"\\]|\\.)*")|(<\/?[A-Za-z][\w.]*|\/?>)|(\b\d+(?:\.\d+)?\b|\btrue\b|\bfalse\b)|([A-Za-z_]\w*(?==))|([{}()[\]=|,:])/g
@@ -21,7 +15,7 @@ export const TOKEN_CLASS: Record<TokenType, string> = {
   punct: "text-muted-foreground/70",
 }
 
-export type Token = { type: TokenType | null; text: string; start: number }
+type Token = { type: TokenType | null; text: string; start: number }
 
 export function tokenize(code: string): Token[] {
   const tokens: Token[] = []

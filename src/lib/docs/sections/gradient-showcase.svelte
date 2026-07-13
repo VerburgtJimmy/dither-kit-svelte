@@ -53,7 +53,7 @@
     <div class="relative flex-1 overflow-hidden rounded-lg border">
       <DitherGradient {from} to={to ?? "transparent"} {direction} opacity={0.85} />
       <div class="relative flex h-full flex-col justify-end gap-1 p-5">
-        <span class="font-pixel-geist text-sm text-foreground">
+        <span class="font-pixel text-sm text-foreground">
           your footer
         </span>
         <span class="font-mono text-[11px] text-muted-foreground">

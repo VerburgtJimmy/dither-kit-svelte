@@ -33,8 +33,8 @@
 <header class="flex flex-col gap-8">
   <div class="flex items-start justify-between gap-4">
     <div class="flex flex-col gap-1.5">
-      <h1 class="font-pixel-geist text-4xl text-foreground sm:text-5xl">
-        dither-kit
+      <h1 class="font-pixel text-4xl text-foreground sm:text-5xl">
+        dither-kit-<span class="text-[#ff3e00]">svelte</span>
       </h1>
       <p class="font-mono text-xs text-muted-foreground">
         five chart types, generative avatars, buttons, and gradient washes on

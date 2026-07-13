@@ -7,8 +7,6 @@ import type {
 /** Everything the docs page renders from: install commands, demo data, the
  * tweak model, and the live code snippets. */
 
-export const REPO = "jimmyverburgt/dither-kit-svelte"
-
 // Update this to the deployed site origin (the site serves its own registry
 // from /r, so a Cloudflare Pages subdomain works as-is).
 export const REGISTRY_BASE = "https://dither-kit-svelte.pages.dev/r"
@@ -216,7 +214,7 @@ export const radarCode = (t: Tweaks): string =>
   <Radar dataKey="mobile" variant="${t.secondaryVariant}" />
 </RadarChart>`
 
-export type AvatarTweaks = {
+type AvatarTweaks = {
   name: string
   hue: number | null // null = derived from the name
 }
@@ -230,7 +228,7 @@ export const avatarCode = (t: AvatarTweaks): string =>
   <DitherAvatar name={m} class="size-10" />
 {/each}`
 
-export type ButtonTweaks = {
+type ButtonTweaks = {
   color: string
   variant: string
   bloom: boolean
@@ -244,7 +242,7 @@ export const buttonCode = (t: ButtonTweaks): string =>
   save changes
 </DitherButton>`
 
-export type GradientTweaks = {
+type GradientTweaks = {
   from: string
   to: string | null // null = transparent
   direction: "up" | "down" | "left" | "right"

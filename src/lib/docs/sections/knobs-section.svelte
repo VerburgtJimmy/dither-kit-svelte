@@ -7,7 +7,7 @@
 
 <section class="flex flex-col gap-4">
   <div class="flex items-baseline gap-3">
-    <h2 class="font-pixel-geist text-lg text-foreground">knobs</h2>
+    <h2 class="font-pixel text-lg text-foreground">knobs</h2>
     <DitherStrip class="h-1.5 flex-1 self-center" />
   </div>
   <dl class="flex flex-col gap-2.5 font-mono text-xs">

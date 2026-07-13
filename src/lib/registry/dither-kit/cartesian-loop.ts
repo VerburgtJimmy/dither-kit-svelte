@@ -10,7 +10,7 @@ import {
 import { rgb } from "./palette"
 
 /** A live view of a value - the loop reads `.current` every frame. */
-export type Ref<T> = { readonly current: T }
+type Ref<T> = { readonly current: T }
 
 export type Star = { key: string; xi: number; depth: number; phase: number }
 export type Surface = { top: number[]; floor: number[] }

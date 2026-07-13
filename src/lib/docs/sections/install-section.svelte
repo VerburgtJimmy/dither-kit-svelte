@@ -24,7 +24,7 @@
 
 <section class="flex flex-col gap-5">
   <div class="flex items-center gap-3">
-    <h2 class="font-pixel-geist text-lg text-foreground">install</h2>
+    <h2 class="font-pixel text-lg text-foreground">install</h2>
     <DitherStrip class="h-1.5 flex-1" />
     <div class="flex items-center gap-1.5">
       {#each PMS as p (p)}

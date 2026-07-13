@@ -1,11 +1,5 @@
 <script lang="ts">
-  import type { AreaVariant } from "$lib/registry/dither-kit"
-  import {
-    BLOOM_PRESETS,
-    type BloomPreset,
-    type Tweaks,
-    VARIANTS,
-  } from "./content"
+  import { BLOOM_PRESETS, type Tweaks, VARIANTS } from "./content"
   import ReplayButton from "./ui/replay-button.svelte"
 
   /** Floating live-tweak panel. Every preview and code snippet on the page
