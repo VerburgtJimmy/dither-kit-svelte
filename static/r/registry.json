@@ -17,109 +17,109 @@
       "registryDependencies": [],
       "files": [
         {
-          "path": "src/lib/components/dither-kit/lib.ts",
+          "path": "src/lib/registry/dither-kit/lib.ts",
           "type": "registry:component",
-          "target": "src/lib/components/dither-kit/lib.ts"
+          "target": "dither-kit/lib.ts"
         },
         {
-          "path": "src/lib/components/dither-kit/palette.ts",
+          "path": "src/lib/registry/dither-kit/palette.ts",
           "type": "registry:component",
-          "target": "src/lib/components/dither-kit/palette.ts"
+          "target": "dither-kit/palette.ts"
         },
         {
-          "path": "src/lib/components/dither-kit/scales.ts",
+          "path": "src/lib/registry/dither-kit/scales.ts",
           "type": "registry:component",
-          "target": "src/lib/components/dither-kit/scales.ts"
+          "target": "dither-kit/scales.ts"
         },
         {
-          "path": "src/lib/components/dither-kit/polar.ts",
+          "path": "src/lib/registry/dither-kit/polar.ts",
           "type": "registry:component",
-          "target": "src/lib/components/dither-kit/polar.ts"
+          "target": "dither-kit/polar.ts"
         },
         {
-          "path": "src/lib/components/dither-kit/dither-paint.ts",
+          "path": "src/lib/registry/dither-kit/dither-paint.ts",
           "type": "registry:component",
-          "target": "src/lib/components/dither-kit/dither-paint.ts"
+          "target": "dither-kit/dither-paint.ts"
         },
         {
-          "path": "src/lib/components/dither-kit/chart-dimensions.svelte.ts",
+          "path": "src/lib/registry/dither-kit/chart-dimensions.svelte.ts",
           "type": "registry:component",
-          "target": "src/lib/components/dither-kit/chart-dimensions.svelte.ts"
+          "target": "dither-kit/chart-dimensions.svelte.ts"
         },
         {
-          "path": "src/lib/components/dither-kit/layer-context.ts",
+          "path": "src/lib/registry/dither-kit/layer-context.ts",
           "type": "registry:component",
-          "target": "src/lib/components/dither-kit/layer-context.ts"
+          "target": "dither-kit/layer-context.ts"
         },
         {
-          "path": "src/lib/components/dither-kit/layer-pass.svelte",
+          "path": "src/lib/registry/dither-kit/layer-pass.svelte",
           "type": "registry:component",
-          "target": "src/lib/components/dither-kit/layer-pass.svelte"
+          "target": "dither-kit/layer-pass.svelte"
         },
         {
-          "path": "src/lib/components/dither-kit/chart-context.svelte.ts",
+          "path": "src/lib/registry/dither-kit/chart-context.svelte.ts",
           "type": "registry:component",
-          "target": "src/lib/components/dither-kit/chart-context.svelte.ts"
+          "target": "dither-kit/chart-context.svelte.ts"
         },
         {
-          "path": "src/lib/components/dither-kit/common-context.ts",
+          "path": "src/lib/registry/dither-kit/common-context.ts",
           "type": "registry:component",
-          "target": "src/lib/components/dither-kit/common-context.ts"
+          "target": "dither-kit/common-context.ts"
         },
         {
-          "path": "src/lib/components/dither-kit/series-context.ts",
+          "path": "src/lib/registry/dither-kit/series-context.ts",
           "type": "registry:component",
-          "target": "src/lib/components/dither-kit/series-context.ts"
+          "target": "dither-kit/series-context.ts"
         },
         {
-          "path": "src/lib/components/dither-kit/polar-context.svelte.ts",
+          "path": "src/lib/registry/dither-kit/polar-context.svelte.ts",
           "type": "registry:component",
-          "target": "src/lib/components/dither-kit/polar-context.svelte.ts"
+          "target": "dither-kit/polar-context.svelte.ts"
         },
         {
-          "path": "src/lib/components/dither-kit/cartesian-root.svelte",
+          "path": "src/lib/registry/dither-kit/cartesian-root.svelte",
           "type": "registry:component",
-          "target": "src/lib/components/dither-kit/cartesian-root.svelte"
+          "target": "dither-kit/cartesian-root.svelte"
         },
         {
-          "path": "src/lib/components/dither-kit/polar-root.svelte",
+          "path": "src/lib/registry/dither-kit/polar-root.svelte",
           "type": "registry:component",
-          "target": "src/lib/components/dither-kit/polar-root.svelte"
+          "target": "dither-kit/polar-root.svelte"
         },
         {
-          "path": "src/lib/components/dither-kit/grid.svelte",
+          "path": "src/lib/registry/dither-kit/grid.svelte",
           "type": "registry:component",
-          "target": "src/lib/components/dither-kit/grid.svelte"
+          "target": "dither-kit/grid.svelte"
         },
         {
-          "path": "src/lib/components/dither-kit/x-axis.svelte",
+          "path": "src/lib/registry/dither-kit/x-axis.svelte",
           "type": "registry:component",
-          "target": "src/lib/components/dither-kit/x-axis.svelte"
+          "target": "dither-kit/x-axis.svelte"
         },
         {
-          "path": "src/lib/components/dither-kit/y-axis.svelte",
+          "path": "src/lib/registry/dither-kit/y-axis.svelte",
           "type": "registry:component",
-          "target": "src/lib/components/dither-kit/y-axis.svelte"
+          "target": "dither-kit/y-axis.svelte"
         },
         {
-          "path": "src/lib/components/dither-kit/dot.svelte",
+          "path": "src/lib/registry/dither-kit/dot.svelte",
           "type": "registry:component",
-          "target": "src/lib/components/dither-kit/dot.svelte"
+          "target": "dither-kit/dot.svelte"
         },
         {
-          "path": "src/lib/components/dither-kit/active-dot.svelte",
+          "path": "src/lib/registry/dither-kit/active-dot.svelte",
           "type": "registry:component",
-          "target": "src/lib/components/dither-kit/active-dot.svelte"
+          "target": "dither-kit/active-dot.svelte"
         },
         {
-          "path": "src/lib/components/dither-kit/legend.svelte",
+          "path": "src/lib/registry/dither-kit/legend.svelte",
           "type": "registry:component",
-          "target": "src/lib/components/dither-kit/legend.svelte"
+          "target": "dither-kit/legend.svelte"
         },
         {
-          "path": "src/lib/components/dither-kit/tooltip.svelte",
+          "path": "src/lib/registry/dither-kit/tooltip.svelte",
           "type": "registry:component",
-          "target": "src/lib/components/dither-kit/tooltip.svelte"
+          "target": "dither-kit/tooltip.svelte"
         }
       ]
     },
@@ -130,48 +130,48 @@
       "description": "Composable dithered area + line charts - children-as-config API with the ordered-dither fill, winking sparkles, a gliding scrub tooltip, selection, and colour bloom. Includes Sparkline. Inspired by Evil Charts (evilcharts.com).",
       "dependencies": [],
       "registryDependencies": [
-        "@dither-kit/core"
+        "https://dither-kit-svelte.jimmyverburgt.com/r/core.json"
       ],
       "files": [
         {
-          "path": "src/lib/components/dither-kit/area-chart.svelte",
+          "path": "src/lib/registry/dither-kit/area-chart.svelte",
           "type": "registry:component",
-          "target": "src/lib/components/dither-kit/area-chart.svelte"
+          "target": "dither-kit/area-chart.svelte"
         },
         {
-          "path": "src/lib/components/dither-kit/line-chart.svelte",
+          "path": "src/lib/registry/dither-kit/line-chart.svelte",
           "type": "registry:component",
-          "target": "src/lib/components/dither-kit/line-chart.svelte"
+          "target": "dither-kit/line-chart.svelte"
         },
         {
-          "path": "src/lib/components/dither-kit/cartesian-loop.ts",
+          "path": "src/lib/registry/dither-kit/cartesian-loop.ts",
           "type": "registry:component",
-          "target": "src/lib/components/dither-kit/cartesian-loop.ts"
+          "target": "dither-kit/cartesian-loop.ts"
         },
         {
-          "path": "src/lib/components/dither-kit/cartesian-canvas.svelte",
+          "path": "src/lib/registry/dither-kit/cartesian-canvas.svelte",
           "type": "registry:component",
-          "target": "src/lib/components/dither-kit/cartesian-canvas.svelte"
+          "target": "dither-kit/cartesian-canvas.svelte"
         },
         {
-          "path": "src/lib/components/dither-kit/cartesian-series.svelte",
+          "path": "src/lib/registry/dither-kit/cartesian-series.svelte",
           "type": "registry:component",
-          "target": "src/lib/components/dither-kit/cartesian-series.svelte"
+          "target": "dither-kit/cartesian-series.svelte"
         },
         {
-          "path": "src/lib/components/dither-kit/area.svelte",
+          "path": "src/lib/registry/dither-kit/area.svelte",
           "type": "registry:component",
-          "target": "src/lib/components/dither-kit/area.svelte"
+          "target": "dither-kit/area.svelte"
         },
         {
-          "path": "src/lib/components/dither-kit/line.svelte",
+          "path": "src/lib/registry/dither-kit/line.svelte",
           "type": "registry:component",
-          "target": "src/lib/components/dither-kit/line.svelte"
+          "target": "dither-kit/line.svelte"
         },
         {
-          "path": "src/lib/components/dither-kit/sparkline.svelte",
+          "path": "src/lib/registry/dither-kit/sparkline.svelte",
           "type": "registry:component",
-          "target": "src/lib/components/dither-kit/sparkline.svelte"
+          "target": "dither-kit/sparkline.svelte"
         }
       ]
     },
@@ -182,28 +182,28 @@
       "description": "Composable dithered bar chart - grouped or stacked, with a staggered grow-in wave, the ordered-dither fill, scrub tooltip, selection, and colour bloom. Inspired by Evil Charts (evilcharts.com).",
       "dependencies": [],
       "registryDependencies": [
-        "@dither-kit/core"
+        "https://dither-kit-svelte.jimmyverburgt.com/r/core.json"
       ],
       "files": [
         {
-          "path": "src/lib/components/dither-kit/bar-chart.svelte",
+          "path": "src/lib/registry/dither-kit/bar-chart.svelte",
           "type": "registry:component",
-          "target": "src/lib/components/dither-kit/bar-chart.svelte"
+          "target": "dither-kit/bar-chart.svelte"
         },
         {
-          "path": "src/lib/components/dither-kit/bar-loop.ts",
+          "path": "src/lib/registry/dither-kit/bar-loop.ts",
           "type": "registry:component",
-          "target": "src/lib/components/dither-kit/bar-loop.ts"
+          "target": "dither-kit/bar-loop.ts"
         },
         {
-          "path": "src/lib/components/dither-kit/bar-canvas.svelte",
+          "path": "src/lib/registry/dither-kit/bar-canvas.svelte",
           "type": "registry:component",
-          "target": "src/lib/components/dither-kit/bar-canvas.svelte"
+          "target": "dither-kit/bar-canvas.svelte"
         },
         {
-          "path": "src/lib/components/dither-kit/bar.svelte",
+          "path": "src/lib/registry/dither-kit/bar.svelte",
           "type": "registry:component",
-          "target": "src/lib/components/dither-kit/bar.svelte"
+          "target": "dither-kit/bar.svelte"
         }
       ]
     },
@@ -214,28 +214,28 @@
       "description": "Composable dithered pie / donut chart - per-pixel radial dither, clockwise sweep-in, slice hover-pop, and colour bloom. Inspired by Evil Charts (evilcharts.com).",
       "dependencies": [],
       "registryDependencies": [
-        "@dither-kit/core"
+        "https://dither-kit-svelte.jimmyverburgt.com/r/core.json"
       ],
       "files": [
         {
-          "path": "src/lib/components/dither-kit/pie-chart.svelte",
+          "path": "src/lib/registry/dither-kit/pie-chart.svelte",
           "type": "registry:component",
-          "target": "src/lib/components/dither-kit/pie-chart.svelte"
+          "target": "dither-kit/pie-chart.svelte"
         },
         {
-          "path": "src/lib/components/dither-kit/pie-loop.ts",
+          "path": "src/lib/registry/dither-kit/pie-loop.ts",
           "type": "registry:component",
-          "target": "src/lib/components/dither-kit/pie-loop.ts"
+          "target": "dither-kit/pie-loop.ts"
         },
         {
-          "path": "src/lib/components/dither-kit/pie-canvas.svelte",
+          "path": "src/lib/registry/dither-kit/pie-canvas.svelte",
           "type": "registry:component",
-          "target": "src/lib/components/dither-kit/pie-canvas.svelte"
+          "target": "dither-kit/pie-canvas.svelte"
         },
         {
-          "path": "src/lib/components/dither-kit/pie.svelte",
+          "path": "src/lib/registry/dither-kit/pie.svelte",
           "type": "registry:component",
-          "target": "src/lib/components/dither-kit/pie.svelte"
+          "target": "dither-kit/pie.svelte"
         }
       ]
     },
@@ -246,33 +246,33 @@
       "description": "Composable dithered radar chart - polygon-membership dither, scale-in entrance, vertex markers, the dither frame, and colour bloom. Inspired by Evil Charts (evilcharts.com).",
       "dependencies": [],
       "registryDependencies": [
-        "@dither-kit/core"
+        "https://dither-kit-svelte.jimmyverburgt.com/r/core.json"
       ],
       "files": [
         {
-          "path": "src/lib/components/dither-kit/radar-chart.svelte",
+          "path": "src/lib/registry/dither-kit/radar-chart.svelte",
           "type": "registry:component",
-          "target": "src/lib/components/dither-kit/radar-chart.svelte"
+          "target": "dither-kit/radar-chart.svelte"
         },
         {
-          "path": "src/lib/components/dither-kit/radar-loop.ts",
+          "path": "src/lib/registry/dither-kit/radar-loop.ts",
           "type": "registry:component",
-          "target": "src/lib/components/dither-kit/radar-loop.ts"
+          "target": "dither-kit/radar-loop.ts"
         },
         {
-          "path": "src/lib/components/dither-kit/radar-canvas.svelte",
+          "path": "src/lib/registry/dither-kit/radar-canvas.svelte",
           "type": "registry:component",
-          "target": "src/lib/components/dither-kit/radar-canvas.svelte"
+          "target": "dither-kit/radar-canvas.svelte"
         },
         {
-          "path": "src/lib/components/dither-kit/radar.svelte",
+          "path": "src/lib/registry/dither-kit/radar.svelte",
           "type": "registry:component",
-          "target": "src/lib/components/dither-kit/radar.svelte"
+          "target": "dither-kit/radar.svelte"
         },
         {
-          "path": "src/lib/components/dither-kit/radar-frame.svelte",
+          "path": "src/lib/registry/dither-kit/radar-frame.svelte",
           "type": "registry:component",
-          "target": "src/lib/components/dither-kit/radar-frame.svelte"
+          "target": "dither-kit/radar-frame.svelte"
         }
       ]
     },
@@ -288,24 +288,24 @@
       "registryDependencies": [],
       "files": [
         {
-          "path": "src/lib/components/dither-kit/avatar.svelte",
+          "path": "src/lib/registry/dither-kit/avatar.svelte",
           "type": "registry:component",
-          "target": "src/lib/components/dither-kit/avatar.svelte"
+          "target": "dither-kit/avatar.svelte"
         },
         {
-          "path": "src/lib/components/dither-kit/pixel.ts",
+          "path": "src/lib/registry/dither-kit/pixel.ts",
           "type": "registry:component",
-          "target": "src/lib/components/dither-kit/pixel.ts"
+          "target": "dither-kit/pixel.ts"
         },
         {
-          "path": "src/lib/components/dither-kit/palette.ts",
+          "path": "src/lib/registry/dither-kit/palette.ts",
           "type": "registry:component",
-          "target": "src/lib/components/dither-kit/palette.ts"
+          "target": "dither-kit/palette.ts"
         },
         {
-          "path": "src/lib/components/dither-kit/lib.ts",
+          "path": "src/lib/registry/dither-kit/lib.ts",
           "type": "registry:component",
-          "target": "src/lib/components/dither-kit/lib.ts"
+          "target": "dither-kit/lib.ts"
         }
       ]
     },
@@ -321,24 +321,24 @@
       "registryDependencies": [],
       "files": [
         {
-          "path": "src/lib/components/dither-kit/button.svelte",
+          "path": "src/lib/registry/dither-kit/button.svelte",
           "type": "registry:component",
-          "target": "src/lib/components/dither-kit/button.svelte"
+          "target": "dither-kit/button.svelte"
         },
         {
-          "path": "src/lib/components/dither-kit/pixel.ts",
+          "path": "src/lib/registry/dither-kit/pixel.ts",
           "type": "registry:component",
-          "target": "src/lib/components/dither-kit/pixel.ts"
+          "target": "dither-kit/pixel.ts"
         },
         {
-          "path": "src/lib/components/dither-kit/palette.ts",
+          "path": "src/lib/registry/dither-kit/palette.ts",
           "type": "registry:component",
-          "target": "src/lib/components/dither-kit/palette.ts"
+          "target": "dither-kit/palette.ts"
         },
         {
-          "path": "src/lib/components/dither-kit/lib.ts",
+          "path": "src/lib/registry/dither-kit/lib.ts",
           "type": "registry:component",
-          "target": "src/lib/components/dither-kit/lib.ts"
+          "target": "dither-kit/lib.ts"
         }
       ]
     },
@@ -354,24 +354,24 @@
       "registryDependencies": [],
       "files": [
         {
-          "path": "src/lib/components/dither-kit/gradient.svelte",
+          "path": "src/lib/registry/dither-kit/gradient.svelte",
           "type": "registry:component",
-          "target": "src/lib/components/dither-kit/gradient.svelte"
+          "target": "dither-kit/gradient.svelte"
         },
         {
-          "path": "src/lib/components/dither-kit/pixel.ts",
+          "path": "src/lib/registry/dither-kit/pixel.ts",
           "type": "registry:component",
-          "target": "src/lib/components/dither-kit/pixel.ts"
+          "target": "dither-kit/pixel.ts"
         },
         {
-          "path": "src/lib/components/dither-kit/palette.ts",
+          "path": "src/lib/registry/dither-kit/palette.ts",
           "type": "registry:component",
-          "target": "src/lib/components/dither-kit/palette.ts"
+          "target": "dither-kit/palette.ts"
         },
         {
-          "path": "src/lib/components/dither-kit/lib.ts",
+          "path": "src/lib/registry/dither-kit/lib.ts",
           "type": "registry:component",
-          "target": "src/lib/components/dither-kit/lib.ts"
+          "target": "dither-kit/lib.ts"
         }
       ]
     },
@@ -382,19 +382,19 @@
       "description": "All of Dither Kit: area, line, bar, pie, and radar dithered charts on one tiny canvas engine, plus the avatar/button/gradient extras. Inspired by Evil Charts (evilcharts.com).",
       "dependencies": [],
       "registryDependencies": [
-        "@dither-kit/area-chart",
-        "@dither-kit/bar-chart",
-        "@dither-kit/pie-chart",
-        "@dither-kit/radar-chart",
-        "@dither-kit/avatar",
-        "@dither-kit/button",
-        "@dither-kit/gradient"
+        "https://dither-kit-svelte.jimmyverburgt.com/r/area-chart.json",
+        "https://dither-kit-svelte.jimmyverburgt.com/r/bar-chart.json",
+        "https://dither-kit-svelte.jimmyverburgt.com/r/pie-chart.json",
+        "https://dither-kit-svelte.jimmyverburgt.com/r/radar-chart.json",
+        "https://dither-kit-svelte.jimmyverburgt.com/r/avatar.json",
+        "https://dither-kit-svelte.jimmyverburgt.com/r/button.json",
+        "https://dither-kit-svelte.jimmyverburgt.com/r/gradient.json"
       ],
       "files": [
         {
-          "path": "src/lib/components/dither-kit/index.ts",
+          "path": "src/lib/registry/dither-kit/index.ts",
           "type": "registry:component",
-          "target": "src/lib/components/dither-kit/index.ts"
+          "target": "dither-kit/index.ts"
         }
       ]
     }

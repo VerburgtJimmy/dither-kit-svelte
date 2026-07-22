@@ -22,10 +22,18 @@ const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..")
 const SRC = join(ROOT, "src/lib/registry/dither-kit")
 const OUT = join(ROOT, "static/r")
 
-// Where files land in a consumer's SvelteKit project (relative to its root).
-const TARGET_DIR = "src/lib/components/dither-kit"
-const NS = "@dither-kit"
-const HOMEPAGE = "https://dither-kit-svelte.jimmyverburgt.com"
+// Where files land in a consumer's project: the CLI resolves `target`
+// relative to its components alias dir (src/lib/components by default), so
+// every item shares one dither-kit/ folder and relative imports line up.
+const TARGET_DIR = "dither-kit"
+const SRC_DIR = "src/lib/registry/dither-kit"
+// Override with REGISTRY_ORIGIN for local install testing.
+const HOMEPAGE =
+  process.env.REGISTRY_ORIGIN || "https://dither-kit-svelte.jimmyverburgt.com"
+// Cross-item deps use absolute self-referencing URLs so a bare
+// `add <url>` install stays zero-config (no namespace setup needed).
+const NS = `${HOMEPAGE}/r`
+const dep = (item) => `${NS}/${item}.json`
 const AUTHOR = "Jimmy Verburgt"
 
 // Shared npm deps live on `core`; chart items inherit them via
@@ -86,7 +94,7 @@ const ITEMS = [
       "line.svelte",
       "sparkline.svelte",
     ],
-    registryDependencies: [`${NS}/core`],
+    registryDependencies: [dep("core")],
     dependencies: [],
     devDependencies: [],
   },
@@ -96,7 +104,7 @@ const ITEMS = [
     description:
       "Composable dithered bar chart - grouped or stacked, with a staggered grow-in wave, the ordered-dither fill, scrub tooltip, selection, and colour bloom. Inspired by Evil Charts (evilcharts.com).",
     files: ["bar-chart.svelte", "bar-loop.ts", "bar-canvas.svelte", "bar.svelte"],
-    registryDependencies: [`${NS}/core`],
+    registryDependencies: [dep("core")],
     dependencies: [],
     devDependencies: [],
   },
@@ -106,7 +114,7 @@ const ITEMS = [
     description:
       "Composable dithered pie / donut chart - per-pixel radial dither, clockwise sweep-in, slice hover-pop, and colour bloom. Inspired by Evil Charts (evilcharts.com).",
     files: ["pie-chart.svelte", "pie-loop.ts", "pie-canvas.svelte", "pie.svelte"],
-    registryDependencies: [`${NS}/core`],
+    registryDependencies: [dep("core")],
     dependencies: [],
     devDependencies: [],
   },
@@ -122,7 +130,7 @@ const ITEMS = [
       "radar.svelte",
       "radar-frame.svelte",
     ],
-    registryDependencies: [`${NS}/core`],
+    registryDependencies: [dep("core")],
     dependencies: [],
     devDependencies: [],
   },
@@ -165,13 +173,13 @@ const ITEMS = [
     // valid when everything is installed.
     files: ["index.ts"],
     registryDependencies: [
-      `${NS}/area-chart`,
-      `${NS}/bar-chart`,
-      `${NS}/pie-chart`,
-      `${NS}/radar-chart`,
-      `${NS}/avatar`,
-      `${NS}/button`,
-      `${NS}/gradient`,
+      dep("area-chart"),
+      dep("bar-chart"),
+      dep("pie-chart"),
+      dep("radar-chart"),
+      dep("avatar"),
+      dep("button"),
+      dep("gradient"),
     ],
     dependencies: [],
     devDependencies: [],
@@ -182,7 +190,7 @@ mkdirSync(OUT, { recursive: true })
 
 function fileEntry(name) {
   return {
-    path: `${TARGET_DIR}/${name}`,
+    path: `${SRC_DIR}/${name}`,
     type: "registry:component",
     target: `${TARGET_DIR}/${name}`,
     content: readFileSync(join(SRC, name), "utf8"),
@@ -221,7 +229,7 @@ const index = {
     dependencies: it.dependencies,
     registryDependencies: it.registryDependencies,
     files: it.files.map((name) => ({
-      path: `${TARGET_DIR}/${name}`,
+      path: `${SRC_DIR}/${name}`,
       type: "registry:component",
       target: `${TARGET_DIR}/${name}`,
     })),
